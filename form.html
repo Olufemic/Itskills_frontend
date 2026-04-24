@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+
+    <form class="form">
+        <h1 style="font-family: Verdana, Geneva, Tahoma, sans-serif;color: #0bff38;" >Registration Form</h1>
+        <p><label for="FirstName"> FirstName:</label><input type="text" id="FirstName" placeholder="Enter your First Name"/></p>
+        <p><label for="LastName">LastName:</label><input type="text" id="LastName" placeholder="Enter your Last Name"/></p>
+
+        <p><label for="Email">Email:</label>
+            <input type="email" id="Email" placeholder="Enter your email"/>
+        </p>
+
+        <p><label for="age">Age:</label>
+            <input type="number" id="age" placeholder="Enter your age"/>
+        </p>
+
+        <p><label for="phoneNmuber">Phone Number:</label>
+            <input type="tel" id="phoneNmuber" placeholder="Enter your phone number"/>
+        </p>
+
+        <p><label for="Gender">Gender:</label>
+
+            <!-- Dropdown -->
+        <select name="Gender" id="Gender" placeholder="Select your gender">
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+        </select></p>
+        <!-- Drop down end -->
+
+        <p><label for="course">Course of study:</label>
+        <select name="course" id="course">
+            <option value="computer_science">Computer Science</option>
+            <option value="business_admin">Business Admin</option>
+            <option value="economics">Economics</option>
+            <option value="nursing">Nursing</option>
+            <option value="civil_engineering">Civil Engineering</option>
+            <option value="international_relations">International Relations</option>
+            <option value="psychology">Psychology</option>
+        </select>
+        </p>
+
+        <p><label for="date">Enrollment Date:</label>
+            <input type="date" id="date" name="date"> </p>
+          
+
+        <p><label for="enrollment">Enrollment Status:</label>
+        <select name="enrollment" id="enrollment">
+            <option value="full_time">Full Time</option>
+            <option value="part_time">Part Time</option>
+        </select>
+    </p>
+
+       <button type="submit"> Register</button>
+       <button type="reset"> Reset</button>
+       
+    </form>
+</body>
+</html>
